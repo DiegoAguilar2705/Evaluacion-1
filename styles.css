@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #000000;
+    padding: 15px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.btn-register {
+    background: #000;
+    color: #dedede;
+    border: none;
+    padding: 9px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0px auto;
+    background: #fff;
+    padding: 0px;
+    border: none;
+}
+
+.section-divider {
+    border: 0;
+    border-top: 3px solid #000;
+    margin: 40px 0;
+}
+
+.hero {
+    border: 1px solid #000000; 
+    margin: 20px; 
+    padding: 40px;
+    gap: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.hero img {
+    width: 115%;
+    filter: grayscale(100%);
+}
+
+.hero-content h2 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    padding-left: 40px;
+    border-left: 4px solid #000;
+    max-width: 500px;
+}
+
+
+.btn-contact-hero {
+    margin-top: 40px;
+    background: #000;
+    color: #fff;
+    padding: 20px 60px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.services h2, .team h2, .contact-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.services-grid article {
+    flex: 1 1 calc(33.333% - 20px);
+    border: 1px solid #000000;
+    padding: 10px;
+}
+
+.services-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.service-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.service-info h3 {
+    font-size: 0.7rem;
+}
+
+.service-info span {
+    font-size: 0.5rem;
+    color: #000000;
+}
+
+
+.team-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.team-grid img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 15px;
+}
+
+.team-grid article {
+    flex: 1;
+    border: 1px solid #000;
+    padding: 20px;
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.badge {
+    background: #000;
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 2px 8px;
+}
+
+.team-grid img {
+    width: 100%;
+    margin-bottom: 15px;
+    filter: grayscale(100%);
+}
+
+.btn-action {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.form-container {
+    max-width: 750px;
+    margin:130px auto;
+    border: 1px solid #000000;
+    padding: 60px;
+}
+
+.contact-section p {
+    text-align: center;
+    letter-spacing: 3px;    
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.contact-section h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.3rem;
+    font-weight: 1000;
+}
+
+.contact-section label {
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form input[type="date"],
+#contact-form textarea {
+    padding: 12px;
+    border: 1px solid #000000;
+    background: #f9f9f9;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+}
+
+
+input[type="submit"] {
+    background: #000000;
+    color: #fcfcfc;
+    padding: 20px;
+    border: none;
+    font-weight: 900;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+
+footer {
+    text-align: right;
+    padding: 30px;
+    background: #ffffff;
+    border-top: #000000 1px solid;
+}
+
+.footer-brand {
+    font-weight: 900;
+}
+
+.footer-copy {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #666;
+}

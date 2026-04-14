@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osorno Computadores - Servicio Técnico</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="nav-container">
+        <div class="logo">
+            <h3>💻</h3>
+        </div>
+        <h1>OSORNO COMPUTADORES</h1>
+        <button class="btn-register">REGISTRARME</button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+    <img src="imagenes/PRINCIPAL.png" alt="Computador de escritorio"> 
+    <div class="hero-content"> 
+        <h2>SOLUCIONES, REPARACIONES Y ARMADO DE EQUIPOS</h2>
+        <p>Ofrecemos una amplia variedad de servicios y productos para los aficionados a la computación. Con más de 10 años de experiencia en el rubro, somos la mejor opción técnica en la región.</p>
+        <button class="btn-contact-hero">SOLICITAR CONTACTO</button>
+    </div>
+</section>
+
+    <div class="services-grid"></div>
+
+    <section class="services">
+        <h2>NUESTROS SERVICIOS</h2>
+        <hr class="section-divider">
+        <div class="services-grid">
+            <article>
+                <img src="imagenes/FORMATEO.jpg" alt="Pantalla con proceso de instalación de sistema operativo">
+                <div class="service-info">
+                    <h3>FORMATEO Y SO</h3>
+                    <span>DESDE $25.000</span>
+                </div>
+            </article>
+            <article>
+                <img src="imagenes/ARMADO.webp" alt="Técnico armando una torre de PC gamer">
+                <div class="service-info">
+                    <h3>ARMADO DE COMPUTADORAS</h3>
+                    <span>DESDE $70.000</span>
+                </div>
+            </article>
+            <article>
+                <img src="imagenes/CAMBIO_PANTALLA.png" alt="Monitor de iMac con pantalla quebrada">
+                <div class="service-info">
+                    <h3>CAMBIO DE PANTALLA</h3>
+                    <span>DESDE $40.000</span>
+                </div>
+            </article>
+            <article>
+                <img src="imagenes/RECUPERACION.jpg" alt="Gráfico representando transferencia de datos y seguridad">
+                <div class="service-info">
+                    <h3>RECUPERACIÓN DE DATOS</h3>
+                    <span>DESDE $26.000</span>
+                </div>
+            </article>
+            <article>
+                <img src="imagenes/INSTALACION_DE_SW.jpg" alt="Iconos de software variados flotando sobre una mano">
+                <div class="service-info">
+                    <h3>INSTALACIÓN SOFTWARE</h3>
+                    <span>DESDE $10.000</span>
+                </div>
+            </article>
+            <article>
+                <img src="imagenes/SOPORTE_REMOTO.png" alt="Técnico con auriculares atendiendo soporte técnico">
+                <div class="service-info">
+                    <h3>SOPORTE REMOTO</h3>
+                    <span>$10.000 /cada 15 min.</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div class="services-grid"></div>
+
+    <section class="team">
+        <h2>NUESTRO TEAM</h2>
+        <hr class="section-divider">
+        <div class="team-grid">
+            <article>
+                <header class="team-header">
+                    <h3>ANA LISA FUENTES</h3>
+                    <span class="badge">SOFTWARE</span>
+                </header>
+                <img src="imagenes/ANALISA.png" alt="Ana Lisa Fuentes, especialista en software">
+                <p>Técnico en informatica especializada en el software, instalación de programas, errores funcionamiento, actualización y activación de software de terceros, recuperación de datos de discos dañados.</p>
+                <button class="btn-action">CONTACTAR</button>
+            </article>
+
+            <article>
+                <header class="team-header">
+                    <h3>ARMANDO TORRES</h3>
+                    <span class="badge">HARDWARE</span>
+                </header>
+                <img src="imagenes/ARMANDOTORRES.jpg" alt="Armando Torres, especialista en hardware">
+                <p>Tecnico en informatica, especializado en el armado de equipos nuevos, desarmado y mantenimiento de equipos, cambio de piezas, limpieza profunda de software, revisión electrica de los componentes.</p>
+                <button class="btn-action">CONTACTAR</button>
+            </article>
+        </div>
+    </section>
+    
+    <div class="services-grid"></div>
+
+    <section class="contact-section">
+        <h2>CONTACTO</h2>
+        <hr class="section-divider">
+        <div class="form-container">
+            <p class="form-subtitle">CONTACTANOS</p>
+            <h3>CUENTANOS, ¿QUÉ NECESITAS HOY?</h3>
+            
+            <form id="contact-form">
+                <label for="name">NOMBRE COMPLETO</label>
+                <input type="text" id="name" placeholder="ENTER NAME..." required>
+
+                <label for="email">CORREO</label>
+                <input type="email" id="email" placeholder="EMAIL@DOMAIN.COM" required>
+
+                <label for="subject">ASUNTO</label>
+                <input type="text" id="subject" placeholder="SUBJECT LINE...">
+
+                <label for="date">FECHA</label>
+                <input type="date" id="date">
+
+                <label for="message">MENSAJE:</label>
+                <textarea id="message" placeholder="DESCRIBE YOUR REQUEST IN DETAIL..."></textarea>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="promo">
+                    <label for="promo">ACEPTO RECIBIR INFORMACIÓN DE PROMOCIONES Y NOTICIAS DE NUESTRA EMPRESA.</label>
+                </div>
+
+                <input type="submit" value="ENVIAR CORREO">
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p class="footer-brand">OSORNO COMPUTADORES</p>
+        <p class="footer-copy">© 2026 OSORNO COMPUTADORES - DIEGO</p>
+    </div>
+</footer>
+
+</body>
+</html>
